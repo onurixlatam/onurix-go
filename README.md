@@ -1,5 +1,7 @@
 # Ejemplos de Cliente API de Onurix en Go
 
+[![CI](https://github.com/onurixlatam/onurix-go/actions/workflows/ci.yml/badge.svg)](https://github.com/onurixlatam/onurix-go/actions/workflows/ci.yml)
+
 [![Go](https://img.shields.io/badge/Go-1.16+-00ADD8?style=flat&logo=go&logoColor=white)](https://golang.org/)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat)](https://opensource.org/licenses/MIT)
