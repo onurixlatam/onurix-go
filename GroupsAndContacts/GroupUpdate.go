@@ -14,13 +14,20 @@ func main() {
 		"Accept":       []string{"application/json"},
 	}
 
-	data := strings.NewReader("client=AQUI_SU_CLIENT&key=AQUI_SU_KEY&id=AQUI_NUEVO_NOMBRE_GRUPO&name=AQUI_NOMBRE_GRUPO")
+	data := strings.NewReader("client=AQUI_SU_CLIENT&key=AQUI_SU_KEY&id=AQUI_ID_GRUPO&name=AQUI_NUEVO_NOMBRE_GRUPO")
 	req, err := http.NewRequest("POST", "https://www.onurix.com/api/v1/group/update", data)
+	if err != nil {
+		fmt.Println(err)
+		return
+	}
 	req.Header = headers
 
 	client := &http.Client{}
 	resp, err := client.Do(req)
-
+	if err != nil {
+		fmt.Println(err)
+		return
+	}
 	defer resp.Body.Close()
 	body, err := ioutil.ReadAll(resp.Body)
 	if err != nil {
